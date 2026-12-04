@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biodkm"
+version = "1.0.0"
+description = "Evidence-preserving biomedical topic evaluation and literature-derived category affinities"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn"]
+
+[project.optional-dependencies]
+text = ["nltk"]
+encoders = ["torch", "transformers"]
+clustering = ["umap-learn", "hdbscan"]
+figures = ["matplotlib", "networkx"]
+audit = ["PyMuPDF", "lxml"]
+reproduce = ["nltk", "matplotlib", "networkx", "PyMuPDF", "lxml"]
+dev = ["build"]
+
+[project.scripts]
+biodkm = "biodkm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}

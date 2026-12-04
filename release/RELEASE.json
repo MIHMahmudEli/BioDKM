@@ -1,0 +1,23 @@
+{
+  "software_version": "1.0.0",
+  "tag": "v1.0.0",
+  "artifact_schema_version": "1.1",
+  "corrected_mesh_dictionary_version": "mesh2024_biodkm_v1.0.0",
+  "status": "release candidate; publication identifiers recorded after anonymous verification",
+  "github_repository": "https://github.com/MIHMahmudEli/BioDKM",
+  "dataset_repository": "https://huggingface.co/datasets/MohsinElis/BioDKM",
+  "manifest_sha256": "7702acdc0cefe79a43e4d3b5201c1f25589d4e4eb8433863cd6b1386fed346fb",
+  "manifest_rows": 1060,
+  "manifest_semantics": {
+    "distribution": "github = verified in the code checkout; huggingface = content-addressed object in the dataset repository; not public / external input / review_only = withheld",
+    "status": "ready = published; manuscript-withheld, external-corpus, rights-review = not published"
+  },
+  "previous_release": {
+    "version": "0.1.0",
+    "github_commit": "b7b3fc7bd3033023fb8a58d2658248a885e42ffd",
+    "dataset_repository_at_release": "https://huggingface.co/datasets/MohsinElis/pubmed-disease-mapping",
+    "dataset_commit": "692d800751a5650536055c58be72e1bf54975227",
+    "note": "Repository histories were consolidated in 1.0.0; these 0.1.0 identifiers are recorded for provenance and are no longer publicly resolvable."
+  },
+  "owner_authority": "Owner-confirmed software/data rights and historical credential invalidation; not independent certification"
+}

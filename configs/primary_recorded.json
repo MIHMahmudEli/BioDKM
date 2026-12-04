@@ -1,0 +1,67 @@
+{
+  "status": "Recorded settings, not a verified environment lock or authorization to execute",
+  "representations": [
+    {
+      "tag": "tfidf",
+      "config": {
+        "name": "tfidf",
+        "representation": "TF-IDF",
+        "preprocessing": "space"
+      },
+      "source": "evidence_resolution/authoritative_v1/kaggle_outputs/tfidf/summary_tfidf.json",
+      "source_sha256": "fa389e764dc556746b8cd732153b6d1b740956923a3151c0b30863b79e8e531b"
+    },
+    {
+      "tag": "biobert",
+      "config": {
+        "name": "biobert",
+        "representation": "BioBERT",
+        "preprocessing": "space",
+        "model_id": "dmis-lab/biobert-v1.1",
+        "model_revision": "551ca18efd7f052c8dfa0b01c94c2a8e68bc5488",
+        "max_length": 128
+      },
+      "source": "evidence_resolution/authoritative_v1/kaggle_outputs/biobert/summary_biobert.json",
+      "source_sha256": "802577fd05afdadd525ce7177f12dc0261b1630d0f57a47b8435a91a01d24bdf"
+    },
+    {
+      "tag": "pubmedbert",
+      "config": {
+        "name": "pubmedbert",
+        "representation": "BioBERT",
+        "preprocessing": "space",
+        "model_id": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract",
+        "model_revision": "d673b8835373c6fa116d6d8006b33d48734e305d",
+        "max_length": 128
+      },
+      "source": "evidence_resolution/authoritative_v1/kaggle_outputs/pubmedbert/summary_pubmedbert.json",
+      "source_sha256": "bb95e2d71bad72f9f6a964bdb863b7bada973c260781188a33ccf0308f78ec7d"
+    },
+    {
+      "tag": "scibert",
+      "config": {
+        "name": "scibert",
+        "representation": "BioBERT",
+        "preprocessing": "space",
+        "model_id": "allenai/scibert_scivocab_uncased",
+        "model_revision": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+        "max_length": 128
+      },
+      "source": "evidence_resolution/authoritative_v1/kaggle_outputs/scibert/summary_scibert.json",
+      "source_sha256": "03d6f4acd16e65226b73d66345e4f1e619aadf10e8324e7176111033785feaa7"
+    },
+    {
+      "tag": "minilm",
+      "config": {
+        "name": "minilm",
+        "representation": "BioBERT",
+        "preprocessing": "space",
+        "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+        "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "max_length": 128
+      },
+      "source": "evidence_resolution/authoritative_v1/kaggle_outputs/minilm/summary_minilm.json",
+      "source_sha256": "fddb1e8df8509ccf423a0085f2b11945b5dfc52489db995144d876649c52050f"
+    }
+  ]
+}
