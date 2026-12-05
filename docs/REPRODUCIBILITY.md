@@ -22,7 +22,7 @@ python -m biodkm --root RECONSTRUCTION verify-primary
 python -m biodkm --root RECONSTRUCTION reproduce-mesh --output-dir OUT
 ```
 
-Expected results for release 1.0.0, from a clean installation of the lock file:
+Expected results for release 1.0.1, from a clean installation of the lock file:
 
 | Command | Expected result |
 |---|---|

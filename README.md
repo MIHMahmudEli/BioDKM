@@ -2,11 +2,11 @@
 
 **BioDKM: An Unsupervised Framework for Biomedical Topic Discovery and Literature-Derived Disease Affinity Mapping**
 
-Version 1.0.0. Code accompanying an unpublished manuscript; no journal acceptance or DOI is claimed.
+Version 1.0.1. Code accompanying an unpublished manuscript; no journal acceptance or DOI is claimed.
 
 BioDKM organizes biomedical abstracts into topics and evaluates how the result depends on the document representation, the clustering algorithm, topic granularity and document coverage. Five representations (TF-IDF, BioBERT, PubMedBERT, SciBERT, Sentence-MiniLM) are projected separately with UMAP and partitioned with KMeans, HDBSCAN and Ward, alongside LDA-derived clustering and BERTopic baselines. Topics are linked to reconstructed PubMed retrieval categories, to a versioned MeSH-linked dictionary, and to literature-derived category affinities. These affinities describe the composition of the retrieved literature; they are not clinical comorbidity or patient-level associations.
 
-Research artifacts: <https://huggingface.co/datasets/MohsinElis/BioDKM> (release `v1.0.0`).
+Research artifacts: <https://huggingface.co/datasets/MohsinElis/BioDKM> (release `v1.0.1`). Release 1.0.0 remains available as GitHub commit `6a4f5c6` and dataset commit `da89e89`.
 
 ## Contributions
 
@@ -53,7 +53,7 @@ Use this environment's Python for all commands below.
 Materialize the research artifacts into a copy of this checkout (`RECONSTRUCTION`). The tool downloads only the dataset files listed in the manifest from the immutable dataset revision, verifies every SHA-256 checksum and byte length, and reports withheld inputs separately.
 
 ```text
-python tools/artifacts.py materialize --revision da89e8960fb24e95839dc78da54f5d8acaa2c9c4 --destination RECONSTRUCTION --report artifacts.json
+python tools/artifacts.py materialize --revision 181c8ad622200eb642e5e06e671b5fde11d2e979 --destination RECONSTRUCTION --report artifacts.json
 python tools/validate_public.py --root RECONSTRUCTION --report public-tests.json
 python tools/public_evidence_checks.py --root RECONSTRUCTION --report public-evidence.json
 python -m biodkm --root RECONSTRUCTION verify-primary
