@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use BioDKM, please cite the software and the accompanying manuscript. The manuscript is unpublished; no DOI or acceptance is asserted."
+type: software
+title: "BioDKM: An Unsupervised Framework for Biomedical Topic Discovery and Literature-Derived Disease Affinity Mapping"
+version: "1.0.1"
+date-released: "2026-12-05"
+authors:
+  - family-names: "Hossain"
+    given-names: "Mohsin Ibna"
+    orcid: "https://orcid.org/0009-0003-9123-9040"
+  - family-names: "Dpio"
+    given-names: "Mosharof Hossain"
+    orcid: "https://orcid.org/0009-0008-1036-033X"
+  - family-names: "Islam"
+    given-names: "Tohedul"
+    orcid: "https://orcid.org/0000-0001-6528-1147"
+  - family-names: "Mondal"
+    given-names: "Rajarshi"
+  - family-names: "Shakib"
+    given-names: "Shadman"
+    orcid: "https://orcid.org/0009-0008-6399-3165"
+  - family-names: "Ahmed"
+    given-names: "Firoz"
+    orcid: "https://orcid.org/0009-0003-0007-7294"
+  - family-names: "Islam"
+    given-names: "Md. Shabiul"
+    orcid: "https://orcid.org/0000-0002-4630-7249"
+repository-code: "https://github.com/MIHMahmudEli/BioDKM"
+repository-artifact: "https://huggingface.co/datasets/MohsinElis/BioDKM"
+license: MIT
+abstract: "Software for biomedical topic discovery and literature-derived retrieval-category affinity mapping across sparse and contextual document representations, with checksum-verified saved-evidence verification. Not independent GPU re-execution or clinical validation."
+keywords:
+  - biomedical text mining
+  - unsupervised topic discovery
+  - scientific reproducibility
+  - MeSH lexical grounding
+preferred-citation:
+  type: unpublished
+  title: "BioDKM: An Unsupervised Framework for Biomedical Topic Discovery and Literature-Derived Disease Affinity Mapping"
+  authors:
+    - family-names: "Hossain"
+      given-names: "Mohsin Ibna"
+      orcid: "https://orcid.org/0009-0003-9123-9040"
+    - family-names: "Dpio"
+      given-names: "Mosharof Hossain"
+      orcid: "https://orcid.org/0009-0008-1036-033X"
+    - family-names: "Islam"
+      given-names: "Tohedul"
+      orcid: "https://orcid.org/0000-0001-6528-1147"
+    - family-names: "Mondal"
+      given-names: "Rajarshi"
+    - family-names: "Shakib"
+      given-names: "Shadman"
+      orcid: "https://orcid.org/0009-0008-6399-3165"
+    - family-names: "Ahmed"
+      given-names: "Firoz"
+      orcid: "https://orcid.org/0009-0003-0007-7294"
+    - family-names: "Islam"
+      given-names: "Md. Shabiul"
+      orcid: "https://orcid.org/0000-0002-4630-7249"
